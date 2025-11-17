@@ -1,0 +1,97 @@
+//Style sheet for List4U
+
+// Removes default browser settings
+* { 
+	margin: 0px;
+    padding: 0px;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #FEE698;  
+} 
+
+/* Floating white bix behind page title - parent to the header elements*/
+.header-background{
+	text-align:center;
+    justify-content: center;
+    background-color: white;
+    opacity: .8;
+}
+
+
+h1 {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-wrap: 1;
+    color: black;
+    font-family: Lora;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: black;
+    font-family: Lora;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 400;
+    margin-top: 0px;
+    line-height: normal;
+}
+
+
+nav { /* Parent to the navigation bar elements*/
+    display: flex;
+    gap: 1rem;
+    text-align:center;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: center;
+    background-color: floralwhite;
+    font-family: Lora;
+    font-size: 30px;`
+}
+
+nav a {
+    color: orange;
+   text-decoration: none;
+
+}
+nav a:hover{
+    color: #2D8FF7 ;
+}
+
+/* For the title of each page*/
+.title {
+    position: absolute;
+    flex-shrink: 0;
+    margin-left: 10px;
+    color: #2D8FF7;
+    font-family: Lora;
+    font-size: 35px;
+    font-style: normal;
+    line-height: normal;
+}
+
+/*For the plus button on the create list page*/
+.plus-button {
+    position: relative;
+    float: right;
+    background-color: #2D8FF7;
+    border: none;
+    color: white;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 40px;
+    margin: 15px 10px 10px 20px;
+    border-radius: 50%;
+}
+
